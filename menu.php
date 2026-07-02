@@ -1,5 +1,5 @@
 <?php
     echo "Home";
-    echo "Product";
-    echo "AboueUs";
+    echo "My name is Ree";
+    
 ?>
